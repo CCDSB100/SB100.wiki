@@ -14,28 +14,28 @@
 | :---:         | :---:  |  :---:          |
 | 🚩 Luis Eduardo Zamariolli | `Pesquisador Visitante` | @Perfil do GitHub|
 
-## [Squad 2️⃣](URL-da-Squad2)
+## [Squad 2️⃣](https://github.com/melissaromao/SB100/wiki/Squad-2%EF%B8%8F%E2%83%A3)
 > 🎯 Responsável pela **conversão de formatos e estruturação de dados**, **vetorização** e **EBR**.
 
 |  Contribuidores | Função |      GitHub     |
 | :---:         | :---:  |  :---:          |
 | 🚩 Dionísio Gava Junior | `Pesquisador Visitante` | @Perfil do GitHub|
 
-## [Squad 3️⃣](URL-da-Squad3)
+## [Squad 3️⃣](https://github.com/melissaromao/SB100/wiki/Squad-3%EF%B8%8F%E2%83%A3)
 > 🎯 Responsável pelo **banco de dados NR**, **Infraestrutura computacional para o LLM em agronegócios**.
 
 |  Contribuidores | Função |      GitHub     |
 | :---:         | :---:  |  :---:          |
 | 🚩 Silvio Fernando Barbieri | `Pesquisador Visitante` | @Perfil do GitHub|
 
-## [Squad 4️⃣](URL-da-Squad4)
+## [Squad 4️⃣](https://github.com/melissaromao/SB100/wiki/Squad-4%EF%B8%8F%E2%83%A3)
 > 🎯 Responsável pelo **transformers para agronegócio**.
 
 |  Contribuidores | Função |      GitHub     |
 | :---:         | :---:  |  :---:          |
 | 🚩 João Ricardo Favan | `Pesquisador Visitante` | @Perfil do GitHub|
 
-## [Squad 5️⃣](URL-da-Squad5)
+## [Squad 5️⃣](https://github.com/melissaromao/SB100/wiki/Squad-5%EF%B8%8F%E2%83%A3)
 > 🎯 Responsável pela **criação de agentes inteligentes**.
 
 |  Contribuidores | Função |      GitHub     |
