@@ -7,7 +7,7 @@
 > [!TIP]
 > Se você está apenas conhecendo o projeto ou já faz parte dele, explore as squads abaixo. Descubra qual delas está mais relacionada ao seu trabalho ou interesse e acesse a página da equipe para acompanhar as atividades e consultar as documentações.
 
-## [Squad 1️⃣](URL-da-Squad1)
+## [Squad 1️⃣](https://github.com/melissaromao/SB100/wiki/Squad-1%EF%B8%8F%E2%83%A3)
 > 🎯 Responsável pela **captação**, **qualificação** e **triagem de conhecimento agronômico**.
 
 |  Contribuidores | Função |      GitHub     |
