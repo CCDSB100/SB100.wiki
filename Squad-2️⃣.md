@@ -1,0 +1,1 @@
+Esta página é dedicada para documentações da squad 2.
