@@ -4,6 +4,7 @@
 |  Contribuidores | Função |      GitHub     |
 | :---:         | :---:  |  :---:          |
 | 🚩 João Ricardo Favan | `Pesquisador Visitante` | @Perfil do GitHub|
+| Maria Eduarda da Cruz de Camargo | `Aluna Bolsista (Iniciação Científica)` | [@mariacamargo-ds](https://github.com/mariacamargo-ds) |
 
 ## 🛠️ Tecnologias Utilizadas
 - Ferramenta 1
