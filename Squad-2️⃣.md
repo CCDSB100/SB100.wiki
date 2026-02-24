@@ -5,7 +5,7 @@
 | :---: | :---: | :---: |
 | 🚩 Dionísio Gava Junior | `Pesquisador Visitante` | @Perfil do GitHub |
 | Nicolas Alves Witzel da Silva | `Aluno Bolsista (Iniciação Científica)` | [@nicolasaws1](https://github.com/nicolasaws1) |
-
+| Leonardo Ricci Santos Oliveira  | `Aluno Bolsista (Iniciação Científica)` | [@leonardoricci-tsi](https://github.com/leonardoricci-tsi) |
 ---
 
 ## 🛠️ Tecnologias Utilizadas
