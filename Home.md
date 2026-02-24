@@ -13,6 +13,7 @@
 |  Contribuidores | Função |      GitHub     |
 | :---:         | :---:  |  :---:          |
 | 🚩 Luis Eduardo Zamariolli | `Pesquisador Visitante` | @Perfil do GitHub|
+| Luis Gustavo Bonfim Ciaramicoli | `Aluno Bolsista (Iniciação Científica)` | [@luisciaramicoli](https://github.com/luisciaramicoli)|
 
 ## [Squad 2️⃣](https://github.com/melissaromao/SB100/wiki/Squad-2%EF%B8%8F%E2%83%A3)
 > 🎯 Responsável pela **conversão de formatos e estruturação de dados**, **vetorização** e **EBR**.
@@ -39,6 +40,7 @@
 | :---:         | :---:  |  :---:          |
 | 🚩 João Ricardo Favan | `Pesquisador Visitante` | @Perfil do GitHub|
 | Maria Eduarda da Cruz de Camargo | `Aluna Bolsista (Iniciação Científica)` | [@mariacamargo-ds](https://github.com/mariacamargo-ds) |
+| Pedro Henrique Ribeiro dos Santos | `Aluno Bolsista (Iniciação Científica)` | [@PepeSlime2](https://github.com/PepeSlime2) |
 
 ## [Squad 5️⃣](https://github.com/melissaromao/SB100/wiki/Squad-5%EF%B8%8F%E2%83%A3)
 > 🎯 Responsável pela **criação de agentes inteligentes**.
