@@ -4,6 +4,7 @@
 |  Contribuidores | Função |      GitHub     |
 | :---:         | :---:  |  :---:          |
 | 🚩 Dionísio Gava Junior | `Pesquisador Visitante` | @Perfil do GitHub|
+| Nicolas Alves Witzel da Silva | `Aluno Bolsista (Iniciação Científica)` | [@nicolasaws1](https://github.com/nicolasaws1) |
 
 ## 🛠️ Tecnologias Utilizadas
 - Ferramenta 1
