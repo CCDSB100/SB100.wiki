@@ -341,7 +341,7 @@ Automatizar a conversão de documentos PDF científicos em representações estr
 ## 🚀 Progresso
 
 ### ✅ Implementado
-
+- [X] Extração de imagens e tabelas  
 - [X] Conversão de PDF → Markdown com OCR em português  
 - [X] Limpeza e reconstrução estrutural de tabelas  
 - [X] Implementação de chunking manual e estruturado  
@@ -352,12 +352,12 @@ Automatizar a conversão de documentos PDF científicos em representações estr
 ---
 
 ### 🔄 Em Validação e Aprimoramento
-- [ ] Extração de imagens e tabelas  
 - [ ] Validação com PDFs científicos complexos (múltiplas colunas e gráficos densos)  
 - [ ] Garantia de leitura integral sem perda estrutural  
 - [ ] Padronização da qualidade do OCR  
 - [ ] Monitoramento e tratamento avançado de erros  
-
+- [ ] Vetorização de Gráficos  
+- [ ] Vetorização de Imagens
 ---
 
 ### 🚧 Próximas Etapas
