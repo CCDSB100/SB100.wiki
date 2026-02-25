@@ -334,7 +334,7 @@ Automatizar a conversão de documentos PDF científicos em representações estr
 
 ## 🗂️ Páginas Squad 2
 
-### [Pipeline de Extração](url)
+### [Pipeline de Extração](https://drive.google.com/file/d/17Q4Wm8069bWoCVuB7OYRU_g2Am-w27VJ/view?usp=sharing)
 
 ---
 
