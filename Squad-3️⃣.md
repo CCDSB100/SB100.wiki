@@ -7,42 +7,17 @@
 | Melissa Ribeiro Romão Dias | `Aluna Bolsista (Iniciação Científica)` | [@melissaromao](https://github.com/melissaromao) |
 
 ## 🛠️ Tecnologias Utilizadas
-- Ferramenta 1
-- Ferramenta 2
-- Ferramenta 3
-
-## 🔗 Links Úteis
-[Link 1](url)
-
-[Link 2](url)
-
-[Link 3](url)
+- Ansible
 
 ## 📄 Documentação Técnica
-> Você pode descrever tudo que sua equipe documentou aqui ou os tipos de informações que precisam ser documentados, como passo a passo, funcionamento da infraestrutura, estrutura do squad, divisões de trabalhos etc.
+> Trabalhos feitos dentro do servidor Fatec.
 <details>
-  <summary><b>Trabalho 1</b></summary>
+  <summary><b>Provisionamento de IAM</b></summary>
 
-  ### Informações Adicionais
+  ### Implementando estrutura de IAM (Identity and Access Management)
   Aqui você pode colocar qualquer conteúdo que queira ocultar por padrão:
   * Histórico de reuniões;
   * Configurações de ambiente complexas;
   * Tabelas de banco de dados.
 
 </details>
-
-## 🗂️ Páginas Squad 3
-> Aqui você pode colocar os nomes de páginas do squad e o link, caso considere melhor organização criar uma página para algo específico.
-### [Documento 1](url)
-### [Documento 2](url)
-### [Documento 3](url)
-
-### 🚀 Progresso
-> Aqui você pode incluir todos os objetivos e resultados já alcançados pela equipe ou o que pretendem atingir.
-
-- [X] Tarefa 1
-- [ ] Tarefa 1
-- [ ] Tarefa 1
-
-> [!TIP]
-> Veja como organizar a documentação da sua equipe com as formatações adequadas no [Guia do GitHub](https://share.google/XrJLG3E66LbpNRev1)
