@@ -368,6 +368,3 @@ Automatizar a conversão de documentos PDF científicos em representações estr
 - [ ] Pipeline pronto para ambiente de produção  
 
 ---
-
-> [!TIP]
-> Veja como organizar a documentação da sua equipe com as formatações adequadas no Guia do GitHub.
