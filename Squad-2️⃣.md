@@ -368,3 +368,96 @@ Automatizar a conversão de documentos PDF científicos em representações estr
 - [ ] Pipeline pronto para ambiente de produção  
 
 ---
+
+<details>
+<summary><b>📚 Estudos Posteriores e Pesquisa Exploratória (2024-LLM-AGRONOMO-VIRTUAL)</b></summary>
+
+<br>
+
+> Ambiente de experimentação técnica e validação avançada de estratégias de leitura, estruturação e vetorização de documentos científicos.
+>  
+> ⚠️ Esta seção representa pesquisas ainda não integradas oficialmente ao pipeline principal.
+
+---
+
+## 🎯 Objetivo dos Estudos
+
+Avaliar e comparar diferentes abordagens para:
+
+- Leitura de PDFs científicos complexos  
+- Extração de texto em PDFs digitais e escaneados  
+- Aplicação avançada de OCR  
+- Estratégias de chunking estrutural e semântico  
+- Impacto da vetorização na qualidade do Retrieval (RAG)  
+- Redução de ruído gerado por OCR  
+
+---
+
+## 🧪 Linhas de Experimento
+
+### 🔎 Extração de Conteúdo
+
+- Testes com Docling  
+- Testes com Tesseract OCR (Português)  
+- Comparação Docling OCR vs OCR externo  
+- Extração isolada de tabelas  
+- Extração isolada de imagens  
+- Processamento por página vs documento completo  
+
+---
+
+### ✂️ Estratégias de Chunking
+
+- Chunking manual baseado em limite de caracteres  
+- Chunking estruturado via Docling HybridChunker  
+- Preservação de tabelas como unidade semântica  
+- Separação por seção científica  
+- Avaliação de impacto no embedding  
+
+---
+
+### 🧠 Vetorização Experimental
+
+- Comparação entre modelos de embeddings densos  
+- Avaliação de embeddings esparsos (SPLADE)  
+- Testes de indexação híbrida  
+- Avaliação da influência da limpeza textual no vetor final  
+
+---
+
+### 📊 Avaliação de PDFs Científicos Complexos
+
+Testes focados em documentos com:
+
+- Múltiplas colunas  
+- Gráficos densos  
+- Tabelas extensas  
+- Fórmulas matemáticas  
+- Layout não linear  
+
+---
+
+## 🧠 Objetivo Estratégico
+
+Esses estudos visam:
+
+- Maximizar a qualidade semântica da recuperação  
+- Minimizar perda estrutural durante OCR  
+- Aumentar precisão no Embedding-Based Retrieval  
+- Criar base sólida para evolução do pipeline  
+
+---
+
+## 🔬 Status
+
+🚧 Em desenvolvimento contínuo  
+📊 Resultados em análise comparativa  
+🧠 Parte do laboratório técnico do projeto  
+
+---
+
+> Esta seção funciona como ambiente de inovação do projeto, permitindo evolução técnica controlada antes da integração definitiva ao pipeline principal.
+
+</details>
+
+---
