@@ -336,6 +336,11 @@ Automatizar a conversão de documentos PDF científicos em representações estr
 
 ### [Pipeline de Extração](https://drive.google.com/file/d/17Q4Wm8069bWoCVuB7OYRU_g2Am-w27VJ/view?usp=sharing)
 
+### [Testes de Chunking e Vetorização](https://github.com/nicolasaws1/ChunkVectorizationTest)
+
+> Página técnica dedicada à análise e comparação de estratégias de chunking
+> e impacto direto na qualidade dos embeddings e do retrieval.
+
 ---
 
 ## 🚀 Progresso
