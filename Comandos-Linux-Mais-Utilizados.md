@@ -50,5 +50,20 @@ Utilizado para auditar as políticas de expiração e o status atual da conta de
   ```
 * **Descrição:** Exibe detalhes completos sobre a validade da senha, data da última alteração e dias restantes.
 
+### 4. Acessar diretórios
+Utilizado para acessar o diretório principal e o das squads.
+
+* **Comando:**
+  ```bash
+  cd /home/sb100  
+  ```
+* **Descrição:** Acessa o diretório raiz do SB100.
+
+* **Comando:**
+  ```bash
+  ls  
+  ```
+* **Descrição:** Lista todos os arquivos e pastas presente no diretório atual em que está.
+
 ## 💡 Contribuição
 Encontrou um comando novo que usamos com frequência? Sinta-se à vontade para atualizar esta documentação!
