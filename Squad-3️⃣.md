@@ -7,16 +7,17 @@
 | Melissa Ribeiro Romão Dias | `Aluna Bolsista (Iniciação Científica)` | [@melissaromao](https://github.com/melissaromao) |
 
 ## 🛠️ Tecnologias Utilizadas
-- Ansible: Automação de Infraestrutura e Provisionamento de IAM.
-- Ferramenta 2
-- Ferramenta 3
+- Linux
+- Git
+- GitHub
+- Docker
+- Google Cloud Platform
+- Terraform
 
 ## 🔗 Links Úteis
-[Documentação Ansible](https://docs.ansible.com)
+[Linux](https://www.linux.org)
 
-[Link 2](url)
-
-[Link 3](url)
+[Git](https://git-scm.com)
 
 ## 📄 Documentação Técnica
 > Detalhamentos de trabalhos, manuais e configurações do servidor.
