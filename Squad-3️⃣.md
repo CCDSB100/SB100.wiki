@@ -4,7 +4,7 @@
 |  Contribuidores | Função |      GitHub     |
 | :---:         | :---:  |  :---:          |
 | 🚩 Silvio Fernando Barbieri | `Pesquisador Visitante` | @Perfil do GitHub|
-| Melissa Ribeiro Romão Dias | `Aluna Bolsista (Iniciação Científica)` | [@melissaromao](https://github.com/melissaromao) |
+| Melissa Ribeiro Romão Dias | `Aluna Monitora Fatec` | [@melissaromao](https://github.com/melissaromao) |
 
 ## 🛠️ Tecnologias Utilizadas
 - Linux
