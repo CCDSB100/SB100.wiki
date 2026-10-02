@@ -19,6 +19,15 @@
 
 [Git](https://git-scm.com)
 
+[GitHub](https://github.com)
+
+[Docker](https://www.docker.com)
+
+[Google Cloud Platform](https://cloud.google.com)
+[Terraform](https://github.com)
+
+
+
 ## 📄 Documentação Técnica
 > Detalhamentos de trabalhos, manuais e configurações do servidor.
 <details>
