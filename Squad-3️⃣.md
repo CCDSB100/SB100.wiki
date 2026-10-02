@@ -24,26 +24,40 @@
 [Docker](https://www.docker.com)
 
 [Google Cloud Platform](https://cloud.google.com)
-[Terraform](https://github.com)
 
-
+[Terraform](https://developer.hashicorp.com/terraform)
 
 ## 📄 Documentação Técnica
 > Detalhamentos de trabalhos, manuais e configurações do servidor.
 <details>
   <summary><b>Provisionamento de IAM</b></summary>
 
-  ### Implementando estrutura de IAM (Identity and Access Management)
-  Aqui você pode colocar qualquer conteúdo que queira ocultar por padrão:
-  * Histórico de reuniões;
-  * Configurações de ambiente complexas;
-  * Tabelas de banco de dados.
+  ### Implementado estrutura de IAM (Identity and Access Management)
+  * Cada squad possui um usuário próprio.
+  * Cada squad tem suas respectivas permissões em seu diretório.
+  * O princípio de privilégio mínimo deve ser seguido o máximo possível.
 
+</details>
+<details>
+  <summary><b>Organização e Repositórios</b></summary>
+
+  ### Implementado estrutura de organização e repositórios para o SB100
+  * O servidor pode se conectar a organização no GitHub.
+  * Cada squad deve ter um ou vários repositórios, se possível, separados por projetos. Se uma squad trabalha com dois ou mais sistemas distintos isso deve ser separado por repositórios.
+  * Cada repositório pode ter uma hierarquia de acesso por times ou tipos de usuário na organização.
+</details>
+<details>
+  <summary><b>Google Cloud Platform</b></summary>
+
+  ### Implementando estrutura em nuvem para o SB100
+  * Cada squad pode executar uma instância no GCP para executar os testes e processamentos pesados.
+  * Para baixar tudo que é necessário para realizar os testes no ambiente, a squad precisa ter um arquivo requirements e também Dockerfile para já subir contêineres com as aplicações, por exemplo: Um contâiner para o front e outro para o back e rodar em qualquer lugar.
+ * O responsável deve se lembrar de desligar a máquina após o processamento, ainda que tenha o mecanismo de auto-shutdown.
 </details>
 
 ## 🗂️ Páginas Squad 4
 > Aqui você pode colocar os nomes de páginas do squad e o link, caso considere melhor organização criar uma página para algo específico.
-### [Documento 1](url)
+### [Comandos Linux Mais Utilizados](url)
 ### [Documento 2](url)
 ### [Documento 3](url)
 
@@ -52,8 +66,6 @@
 ### 🚀 Progresso
 > Aqui você pode incluir todos os objetivos e resultados já alcançados pela equipe ou o que pretendem atingir.
 
-- [ ] Migração Servidor Fatec
+- [x] Migração Servidor Fatec
 - [x] Repositório + Wiki
-- [ ] Provisionamento de IAM Servidor
-- [ ] Pipeline CD (Servidor-Git-GitHub)
-- [ ] Orquestração Multi-Stage (Dev, Teste e Homologação)
+- [x] Provisionamento de IAM Servidor
