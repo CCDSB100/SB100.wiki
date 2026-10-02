@@ -57,9 +57,7 @@
 
 ## 🗂️ Páginas Squad 4
 > Aqui você pode colocar os nomes de páginas do squad e o link, caso considere melhor organização criar uma página para algo específico.
-### [Comandos Linux Mais Utilizados](url)
-### [Documento 2](url)
-### [Documento 3](url)
+### [Comandos Linux Mais Utilizados | Squad 3](https://github.com/CCDSB100/SB100/wiki/Comandos-Linux-Mais-Utilizados)
 
 ***
 
