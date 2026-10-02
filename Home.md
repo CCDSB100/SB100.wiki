@@ -13,7 +13,6 @@
 |  Contribuidores | Função |      GitHub     |
 | :---:         | :---:  |  :---:          |
 | 🚩 Luis Eduardo Zamariolli | `Pesquisador Visitante` | @Perfil do GitHub|
-| Luis Gustavo Bonfim Ciaramicoli | `Aluno Bolsista` | [@luisciaramicoli](https://github.com/luisciaramicoli)|
 
 ## [Squad 2️⃣](https://github.com/melissaromao/SB100/wiki/Squad-2%EF%B8%8F%E2%83%A3)
 > 🎯 Responsável pela **conversão de formatos e estruturação de dados**, **vetorização** e **EBR**.
@@ -22,8 +21,6 @@
 | :---:         | :---:  |  :---:          |
 | 🚩 Dionísio Gava Junior | `Pesquisador Visitante` | @Perfil do GitHub|
 | Nicolas Alves Witzel da Silva | `Aluno Bolsista` | [@nicolasaws1](https://github.com/nicolasaws1) |
-| Leonardo Ricci Santos Oliveira  | `Aluno Voluntário` | [@leonardoricci-tsi](https://github.com/leonardoricci-tsi) |
-
 
 ## [Squad 3️⃣](https://github.com/melissaromao/SB100/wiki/Squad-3%EF%B8%8F%E2%83%A3)
 > 🎯 Responsável pelo **banco de dados NR**, **Infraestrutura computacional para o LLM em agronegócios**.
@@ -49,5 +46,4 @@
 |  Contribuidores | Função |      GitHub     |
 | :---:         | :---:  |  :---:          |
 | 🚩 Luis Hilario Tobler Garcia | `Pesquisador Visitante` | @Perfil do GitHub|
-| Lucas dos Santos Gonçalves | `Aluno Voluntário` | @Perfil do GitHub |
 | Daniel Demico | `Aluno Voluntário` | @Perfil do GitHub |
